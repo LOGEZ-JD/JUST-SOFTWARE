@@ -1,0 +1,122 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0eded;
+  padding: 20px;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+nav {
+  background-color: #689c99;
+  padding: 10px 0;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav ul li a:hover {
+  text-decoration: overline;
+}
+
+/* Common Section Style */
+header, .about, .skills, .projects, .contact {
+  background-color: #7cbae3;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  width: 80%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  background-color: #9534db;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100px;
+  text-align: center;
+}
+
+/* Projects */
+.project {
+  margin-top: 15px;
+}
+
+.project-button {
+  display: inline-block;
+  background-color: #db348d;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.project-button:hover {
+  background-color: #4b3dbb;
+}
+.testimonials {
+  background-color: #d6eaf8;
+  padding: 25px;
+  margin: 25px auto;
+  border-radius: 10px;
+  width: 80%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card {
+  background-color: white;
+  padding: 18px;
+  margin: 11px 0;
+  border-left: 5px solid #3498db;
+  border-radius: 8px;
+}
+
+/* Mobile styles (for screens smaller than 768px) */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .skills {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header, .about, .skills, .projects, .contact, .testimonials {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .project-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
